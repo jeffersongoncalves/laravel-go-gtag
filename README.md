@@ -2,6 +2,10 @@
 
 # Laravel Go Gtag
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gtag?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gtag/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gtag/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gtag/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gtag?style=flat-square)](LICENSE.md)
+
 [Google tag (gtag.js)](https://developers.google.com/tag-platform/gtagjs) for [Laravel for Go](https://laravel.com/go), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-gtag](https://github.com/jeffersongoncalves/laravel-gtag). The settings live in the same `settings` rows (group `gtag`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
